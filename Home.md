@@ -4,7 +4,7 @@
 Exemple: Regardera dans le rawdata pour "ICANN Reserved Name", si oui, registred = yes
 
 
-class asia_handler {
+`class asia_handler {
     function parse($data_str, $query) {
         $r = array();
         $r['regrinfo'] = generic_parser_b($data_str['rawdata']);
@@ -21,4 +21,4 @@ class asia_handler {
         );
         return $r;
     }
-}
+}`
